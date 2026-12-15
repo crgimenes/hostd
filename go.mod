@@ -3,7 +3,7 @@ module github.com/crgimenes/hostd
 go 1.27.5
 
 require (
-	github.com/crgimenes/filo v0.1.5
+	github.com/crgimenes/filo v0.1.6
 	github.com/crgimenes/glaze v0.0.88
 	modernc.org/sqlite v1.64.0
 )
